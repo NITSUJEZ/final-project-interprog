@@ -314,15 +314,10 @@ class CarRentalSystem {
         discountStrategy = newStrategy;
     }
 
-    //Toggle discount (turn off 10% discount)
-    void toggleDiscount() {
-        if (dynamic_cast<TenPercentDiscount*>(discountStrategy)) {
-            discountStrategy = new NoDiscount(); //Turn off discount
-            cout << "Discount has been turned off.\n";
-        } else {
-            discountStrategy = new TenPercentDiscount(); //Apply 10% discount
-            cout << "10% Discount has been applied.\n";
-        }
+    //Turn off discount
+    void disableDiscount() {
+        setDiscountStrategy(new NoDiscount());
+        cout << "Discount has been turned off.\n";
     }
 };
 
@@ -368,7 +363,7 @@ int main() {
                 cout << "Discount strategy set to 10% off.\n";
                 break;
             case 8:
-                system.toggleDiscount();  
+                system.disableDiscount();  
                 break;
             case 9:
                 cout << "Exiting the system.\n";
