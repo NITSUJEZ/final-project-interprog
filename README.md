@@ -1,37 +1,33 @@
-Car Rental System
+# Car Rental System
 
-Project Description:
-This project is a console-based Car Rental System written in C++. It simulates the basic operations of a car rental service, including adding cars, renting them out, returning them, and managing discounts. The system uses object-oriented principles and the Strategy Design Pattern for handling different discount types.
+A menu-driven C++ console application developed for an academic intermediate programming project. It simulates rental operations using object-oriented programming and the Strategy design pattern.
 
-Features:
-- Add a new car with brand, model, year, and rental price per day
-- Display a list of available cars
-- Rent a car for a specified number of days
-- Return a rented car
-- Remove a car from the system
-- Update the rental price of a car
-- Apply or remove a 10% discount using a discount strategy
-- Input validation for integers and double values
+## Features
 
-How to Run:
-1. Open your terminal or command prompt.
-2. Navigate to the folder where your source file CODE.cpp is located.
-3. Compile the program using a C++ compiler. 
-4. Run the program.
-5. Once the program is running, you will see a menu with several options.
-   
-Sample menu:
---- Car Rental System Menu ---
-1. Add Car
-2. Display Available Cars
-3. Rent Car
-4. Return Car
-5. Remove Car
-6. Change Car Rental Price
-7. Apply 10% Discount
-8. Turn Off Discount
-9. Exit
-    
-Team Members:
-Justin Laurel,
-Cedrick Mendoza
+- Add, list, remove and update rental cars.
+- Rent and return cars, with availability tracking.
+- Calculate rental charges based on duration and a selectable discount strategy.
+- Validate numeric input for rental details.
+
+## Run locally
+
+With a C++17 compiler, from the repository root:
+
+```sh
+g++ -std=c++17 CODE.cpp -o car-rental
+./car-rental
+```
+
+Choose option 1 to add a car, option 3 to rent it and option 4 to return it. Option 9 exits.
+
+## Project structure
+
+- `CODE.cpp` — standalone implementation and entry point.
+- `header/` and `src/` — additional modularization work; not required to run the standalone program.
+
+This is a classroom prototype: data is stored in memory during execution. It is not a production rental or payment system.
+
+## Team members
+
+- Justin Laurel
+- Cedrick Mendoza
